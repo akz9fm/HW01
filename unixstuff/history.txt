@@ -1,0 +1,100 @@
+   97  ls backups
+   98  cp science.txt tempfile.txt
+   99  ls
+  100  rm tempfile.txt
+  101  ls
+  102  mkdir tempstuff
+  103  ls
+  104  rmdir tempstuff
+  105  ls
+  106  cat science.txt
+  107  clear
+  108  more science.txt
+  109  head science.txt
+  110  head -5 science.txt
+  111  tail science.txt
+  112  more science.txt
+  113  /science
+  114  grep science science.txt
+  115  grep -i science science.txt
+  116  grep -i 'spinning top' science.txt
+  117  wc -w science.txt
+  118  cat
+  119  cat > list1
+  120  cat list1
+  121  cat > list2
+  122  cat >>list1
+  123  cat list1
+  124  cat list1 list2 > biglist
+  125  cat biglist
+  126  sort
+  127  sort < biglist
+  128  sort < biglist > slist
+  129  cat slist
+  130  histroy
+  131  history
+  132  who > names.txt
+  133  sort < names.txt
+  134  who |
+  135  who | sort
+  136  who | wc -1
+  137  grep -h p list? | sort > sorted_plist.txt
+  138  ls list*
+  139  ls *list
+  140  ls ?list
+  141  ls
+  142  cd 1655
+  143  cd hw
+  144  ls
+  145  cd HW01
+  146  ls
+  147  cd unixstuff
+  148  ls
+  149  who > names.txt
+  150  ls
+  151  sort < names.txt
+  152  who | sort
+  153  who | wc -l
+  154  grep -h p list? | sort > sorted_plist.txt
+  155  ls
+  156  more sorted_plist.txt
+  157  pwd
+  158  ls list*
+  159  ls *list
+  160  ls ?list
+  161  ls -l
+  162  chmod go-rwx biglist
+  163  chmod a+rw biglist
+  164  chmod -rwx science.txt
+  165  ls -1
+  166  ls -l
+  167  ps -u mst3k
+  168  ps -u akz9fm
+  169  sleep 10
+  170  sleep 100
+  171  bg
+  172  jobs
+  173  fg %1
+  174  jobs
+  175  kill %1
+  176  sleep 100 &
+  177  jobs
+  178  kill %4
+  179  jobs
+  180  kill %2
+  181  jobs
+  182  sleep 100 &
+  183  ps
+  184  kill 140504
+  185  jobs
+  186  which myexec
+  187  wc myfile.txt
+  188  echo $SHELL
+  189  printenv | more
+  190  export VAR=value
+  191  export NUM_CPUS=16
+  192  export MEM=64
+  193  ncpus=${NUM_CPUS}
+  194  source envs.sh
+  195  echo $ncpus
+  196  history 100 > history.txt
